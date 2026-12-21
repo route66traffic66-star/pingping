@@ -9,7 +9,7 @@
 
 [Unit]
 Description=pingping — link quality monitoring
-Documentation=https://github.com/githubflyideas/pingping
+Documentation=https://github.com/route66traffic66-star/pingping
 After=network-online.target
 Wants=network-online.target
 
