@@ -53,7 +53,7 @@ ZABBIX
   PINGPING_ZABBIX_TOKEN (or PINGPING_ZABBIX_TOKEN_FILE, --zabbix-token-file F)
   serves GET /api/stats: per target, the last 5 minutes' p50/p90/p99, loss and
   loss bursts. Read-only, no hosts or raw samples. Use it with the fogping
-  Zabbix template: github.com/githubflyideas/fogping/tree/main/zabbix
+  Zabbix template: github.com/route66traffic66-star/fogping/tree/main/zabbix
 
 OUTBOUND
   pingping makes no requests of its own beyond the probes you configure. There
@@ -133,7 +133,7 @@ EXAMPLES
 `
 
 const helpFooter = `
-Source, ADRs and the Windows notes: https://github.com/githubflyideas/pingping
+Source, ADRs and the Windows notes: https://github.com/route66traffic66-star/pingping
 `
 
 func printHelp(w io.Writer) {

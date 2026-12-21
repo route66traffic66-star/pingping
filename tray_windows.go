@@ -187,7 +187,7 @@ const (
 	niifInfo    = 0x1
 )
 
-const homepage = "https://github.com/githubflyideas/pingping"
+const homepage = "https://github.com/route66traffic66-star/pingping"
 
 // tray is one running tray icon.
 type tray struct {
