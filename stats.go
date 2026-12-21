@@ -10,7 +10,7 @@ import (
 )
 
 // Read-only statistics for Zabbix. Same contract and same template as
-// fogping: https://github.com/githubflyideas/fogping/tree/main/zabbix
+// fogping: https://github.com/route66traffic66-star/fogping/tree/main/zabbix
 //
 // Off unless pingping runs with --zabbix (and a token), and off means absent: no route, no
 // help text the user has to read, nothing in the UI. pingping without it is

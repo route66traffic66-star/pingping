@@ -19,7 +19,7 @@
 **Step 1 — download and start it** (Linux x86-64, one command):
 
 ```bash
-mkdir -p ~/pingping && cd ~/pingping && curl -LO https://github.com/githubflyideas/pingping/releases/download/v0.7.17/pingping-linux-amd64 && mv pingping-linux-amd64 pingping && chmod +x pingping && ./pingping
+mkdir -p ~/pingping && cd ~/pingping && curl -LO https://github.com/route66traffic66-star/pingping/releases/download/v0.7.17/pingping-linux-amd64 && mv pingping-linux-amd64 pingping && chmod +x pingping && ./pingping
 ```
 
 **Step 2 — open it.** Go to <http://localhost:8518>. The first screen
@@ -34,13 +34,13 @@ a host name or IP, watched by ping, TCP or HTTP. Everything — targets,
 accounts, the password — is changed in the console, while it runs.
 
 **Windows:** download
-[pingping-0.7.17-setup.exe](https://github.com/githubflyideas/pingping/releases/download/v0.7.17/pingping-0.7.17-setup.exe)
+[pingping-0.7.17-setup.exe](https://github.com/route66traffic66-star/pingping/releases/download/v0.7.17/pingping-0.7.17-setup.exe)
 and run it. It asks for a port (8518 is fine), installs pingping as a
 service, and opens the console in your browser at the end — the same
 first screen, create the admin account. A tray icon shows the status.
 
 **macOS (Apple silicon):** download
-[pingping-darwin-arm64](https://github.com/githubflyideas/pingping/releases/download/v0.7.17/pingping-darwin-arm64),
+[pingping-darwin-arm64](https://github.com/route66traffic66-star/pingping/releases/download/v0.7.17/pingping-darwin-arm64),
 then `chmod +x pingping-darwin-arm64` and run it — same steps as Linux.
 
 ## Going live
@@ -100,7 +100,7 @@ PINGPING_ZABBIX_TOKEN_FILE=zabbix.token ./pingping --zabbix
 Zabbix then polls a read-only stats page (`GET /api/stats`): per
 target, the last five minutes' p50/p90/p99, loss and loss bursts. It is
 the same contract as fogping, so the
-[fogping Zabbix 7.0 template](https://github.com/githubflyideas/fogping/tree/main/zabbix/template_fogping/7.0)
+[fogping Zabbix 7.0 template](https://github.com/route66traffic66-star/fogping/tree/main/zabbix/template_fogping/7.0)
 works unchanged — just set `{$FOGPING.URL}` to `http://<host>:8518`.
 Off by default; without `--zabbix` nothing changes. On Windows, keep
 the token file in a folder only the service account and administrators
@@ -114,7 +114,7 @@ JSON file; **⇧ import…** shows a preview — what will be added, skipped
 or rejected, and why — before anything changes. Import only adds:
 existing targets are never changed or removed. Export is open to every
 signed-in account; import is admin-only. The same file works in
-[fogping](https://github.com/githubflyideas/fogping). Format spec:
+[fogping](https://github.com/route66traffic66-star/fogping). Format spec:
 [docs/targets-format.md](docs/targets-format.md) · JSON Schema:
 [docs/targets.schema.json](docs/targets.schema.json).
 
@@ -127,8 +127,8 @@ API: [docs/API.md](docs/API.md) · OpenAPI 3.1:
 ---
 
 Friendly link: [SmokePing](https://github.com/oetiker/SmokePing) ·
-Sibling project: [fogping](https://github.com/githubflyideas/fogping) (one binary, embedded SQLite, Web UI) ·
-[⭐ Star](https://github.com/githubflyideas/pingping) ·
+Sibling project: [fogping](https://github.com/route66traffic66-star/fogping) (one binary, embedded SQLite, Web UI) ·
+[⭐ Star](https://github.com/route66traffic66-star/pingping) ·
 [GitHub Sponsors](https://github.com/sponsors/githubflyideas)
 
 ## License Terms
