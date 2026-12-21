@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/githubflyideas/pingping/blob/main/docs/targets.schema.json",
+  "$id": "https://github.com/route66traffic66-star/pingping/blob/main/docs/targets.schema.json",
   "title": "netping-targets",
   "description": "Target list shared by pingping and fogping (version 1). See docs/targets-format.md. Unknown properties are ignored by readers.",
   "type": "object",
