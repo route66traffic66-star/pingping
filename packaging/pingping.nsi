@@ -29,7 +29,7 @@
 
 !define APPNAME   "pingping"
 !define PUBLISHER "githubflyideas"
-!define HOMEPAGE  "https://github.com/githubflyideas/pingping"
+!define HOMEPAGE  "https://github.com/route66traffic66-star/pingping"
 !define REGKEY    "Software\Microsoft\Windows\CurrentVersion\Uninstall\${APPNAME}"
 
 Name "${APPNAME} ${VERSION}"
